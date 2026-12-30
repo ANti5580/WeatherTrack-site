@@ -1,6 +1,6 @@
 # WeatherTrak
 
-A UK weather dashboard with hourly forecasts and feels-like temperatures, a temperature graph, a daily outlook, a five-day forecast, wind in mph, and timed weather reminders.
+A UK weather dashboard that refreshes its forecast data every 15 minutes while open, with hourly forecasts and feels-like temperatures, a temperature graph, a daily outlook, a five-day forecast, wind in mph, and timed weather reminders.
 
 ## Open it
 
