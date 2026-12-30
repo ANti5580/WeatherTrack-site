@@ -1,6 +1,6 @@
 # WeatherTrak
 
-A location-neutral UK weather dashboard with hourly and five-day forecasts, a temperature and feels-like graph, wind in mph, and timed weather reminders.
+A UK weather dashboard with hourly forecasts and feels-like temperatures, a temperature graph, a daily outlook, a five-day forecast, wind in mph, and timed weather reminders.
 
 ## Open it
 
@@ -12,4 +12,4 @@ Search for a town or postcode, or use the location button. The selected place an
 
 ## Forecasts and reminders
 
-Open-Meteo supplies the forecast, with the UK Met Office model shown as a comparison when available. Add a reminder time and the page will notify you 15 minutes beforehand with the forecast for the reminder time. Allow browser notifications when prompted. The page needs to remain open for reminders; browser or operating system suspension can delay them. Notifications while the page is closed would need a hosted push service or a native app.
+Open-Meteo supplies the forecast, with the UK Met Office model shown as a comparison when available. Add a reminder time and choose every day, weekdays, weekends, or specific days. The page notifies you 15 minutes beforehand with the forecast for the reminder time. Allow browser notifications when prompted. The page needs to remain open for reminders; browser or operating system suspension can delay them. Notifications while the page is closed would need a hosted push service or a native app.
