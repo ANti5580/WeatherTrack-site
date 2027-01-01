@@ -1,0 +1,13 @@
+{
+  "name": "WeatherTrak",
+  "short_name": "WeatherTrak",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f4",
+  "theme_color": "#285b48",
+  "icons": [
+    { "src": "assets/weathertrak-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/weathertrak-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
